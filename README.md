@@ -22,9 +22,9 @@ A FastAPI server streams the pipeline's events to a React web UI. The UI shows e
 | --- | --- | --- |
 | 74138 | 3-to-8 line decoder / demultiplexer | 64 combinations |
 | 82S100 | Programmable logic array, set up as a 16-bit address decoder | 65,536 combinations |
-| SN5446A | BCD-to-seven-segment decoder / driver (drafted from its datasheet) | |
+| SN5446A | BCD-to-seven-segment decoder / driver (drafted from its datasheet) | 128 combinations |
 
-Note: `spec/registry.py` on `main` currently registers only `sn5446a`. Approving the SN5446A draft replaced the earlier list instead of adding to it. Add `"74138"` and `"82s100"` back to `_KNOWN_CHIP_IDS` to run those chips.
+Chips are registered in `_KNOWN_CHIP_IDS` in `spec/registry.py`. The UI's **Reset** button empties this list so a demo can start from a blank chip menu. Approving a chip afterwards commits and pushes the registry, so if you reset during a demo, check that list before pushing.
 
 ## Repository layout
 
